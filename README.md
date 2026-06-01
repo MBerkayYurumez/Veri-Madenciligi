@@ -30,6 +30,7 @@ Projede aşağıdaki makine öğrenmesi algoritmaları uygulanmıştır:
 -Decision tree
 
 Modeller Test & Score widget'ı ile değerlendirilmiştir.
+
 <img width="189" height="94" alt="image" src="https://github.com/user-attachments/assets/448d41d1-e9c8-4b30-8e0a-89b76b81d029" />
 
 
@@ -41,4 +42,5 @@ CA (Classification Accuracy)
 Random forest modeli en yüksek AUC ve doğruluk oranına sahiptir.
 
 En başarılı model için Confusion Matrix çıktısı incelenmiştir.
+
 <img width="409" height="183" alt="image" src="https://github.com/user-attachments/assets/a0b71003-4107-444e-b563-30b79d1aa0d0" />
